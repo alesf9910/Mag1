@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../MagFlow.Core/MagFlow.Core.csproj" />
+    <ProjectReference Include="../MagFlow.Sdk/MagFlow.Sdk.csproj" />
+  </ItemGroup>
+</Project>

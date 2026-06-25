@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/MagFlow.Core/MagFlow.Core.csproj" />
+  <Project Path="src/MagFlow.Sdk/MagFlow.Sdk.csproj" />
+  <Project Path="src/MagFlow.BlazorServer/MagFlow.BlazorServer.csproj" />
+  <Project Path="src/MagFlow.MauiBlazor/MagFlow.MauiBlazor.csproj" />
+  <Project Path="tests/MagFlow.Core.Tests/MagFlow.Core.Tests.csproj" />
+</Solution>
